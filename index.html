@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Phân loại qua webcam</title>
+  <link rel="stylesheet" href="app.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Phân loại qua webcam</h1>
+      <p id="status" role="status">Camera đang tắt.</p>
+    </header>
+    <section class="layout" aria-label="Camera và kết quả">
+      <div>
+        <div class="preview">
+          <video id="video" autoplay muted playsinline aria-label="Hình ảnh từ webcam"></video>
+          <div id="placeholder">Bật camera để bắt đầu</div>
+        </div>
+        <div class="controls">
+          <button id="start">Bật camera</button>
+          <button id="stop" disabled>Tắt camera</button>
+        </div>
+      </div>
+      <aside aria-label="Kết quả phân loại">
+        <h2>Dự đoán</h2>
+        <p id="prediction">—</p>
+        <p id="latency"></p>
+        <ul id="scores"></ul>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>
